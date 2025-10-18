@@ -1,0 +1,9 @@
+ccxt
+pandas
+numpy
+pydantic
+python-dotenv
+pyyaml
+ta
+loguru
+pytest
